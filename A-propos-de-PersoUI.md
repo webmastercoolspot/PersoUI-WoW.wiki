@@ -10,7 +10,7 @@ Version Retail WoW :
 Version Classic WoW :
 `_classic_/Interface/AddOns`
 
-A noter qu'il faut aussi cocher dans vos option un zoom d'interface a 0.8
+A noter qu'il faut aussi cocher et mettre l'**UI Scale** a 0.9
  
 # Aperçu
 
