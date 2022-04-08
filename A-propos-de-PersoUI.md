@@ -4,10 +4,14 @@ Ce projet a été fait dans le but d'avoir une interface d'affichage global qui 
 
 Pour installer cette addon il suffit de mettre le zip ou de dézipper le fichier et de le mettre dans votre répertoire 
 
+Version Retail WoW :
 `_retail_/Interface/AddOns`
 
-A noter qu'il faut aussi cocher dans vos option un zoom d'interface a 0.8
+Version Classic WoW :
+`_classic_/Interface/AddOns`
 
+A noter qu'il faut aussi cocher dans vos option un zoom d'interface a 0.8
+ 
 # Aperçu
 
 Une fois installé voici à quoi ressemble l'Addon :+1: 
