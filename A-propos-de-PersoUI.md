@@ -12,4 +12,4 @@ A noter qu'il faut aussi cocher dans vos option un zoom d'interface a 0.8
 
 Une fois installé voici à quoi ressemble l'Addon :+1: 
 
-![Interface PersoUI](https://www.coolspot.fr/img-wiki-github-projet-persoui.png)
+![Interface PersoUI](https://github.com/webmastercoolspot/PersoUI-WoW/blob/main/wiki_images/img-wiki-github-projet-persoui.png)
